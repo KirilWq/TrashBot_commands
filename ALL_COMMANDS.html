@@ -28,7 +28,7 @@
 <body>
     <div class="container">
         <h1>🤖 Команди Бота</h1>
-        <p class="subtitle">Повний список всіх команд з поясненнями • 182 команд</p>
+        <p class="subtitle">Повний список всіх команд з поясненнями • 183 команд</p>
 
         <div class="important">
             <strong>⚠️ ВАЖЛИВО:</strong> Всі команди використовують підкреслення (_) між словами!<br>
@@ -76,8 +76,8 @@
             <div class="command"><div class="command-name">/use &lt;предмет&gt;</div><div class="command-desc">⚡ Використати предмет (тренажер, підкова, щит діють у дуелях)</div></div>
             <div class="command"><div class="command-name">/crypto</div><div class="command-desc">🪙 Твій крипто-баланс і курс обміну</div></div>
             <div class="command"><div class="command-name">/convert &lt;сума&gt;</div><div class="command-desc">💱 Обміняти ігрові монети на CRYPTO</div><div class="example">/convert 100</div></div>
-            <div class="command"><div class="command-name">/quests</div><div class="command-desc">📋 Щоденні квести</div></div>
-            <div class="command"><div class="command-name">/questclaim &lt;ID&gt;</div><div class="command-desc">🎁 Забрати нагороду за виконаний квест</div><div class="example">/questclaim feed_3_times</div></div>
+            <div class="command"><div class="command-name">/quests</div><div class="command-desc">📋 3 квести на сьогодні (міняються опівночі за Києвом). Нагорода видається сама, кнопка «🎁 Забрати все» дає бонус за всі три</div></div>
+            <div class="command"><div class="command-name">/questclaim</div><div class="command-desc">🎁 Забрати старі невидані нагороди за квести (нові видаються самі)</div></div>
         </div>
 
         <!-- Казино -->
@@ -247,14 +247,15 @@
         <!-- Бос-Дуелі -->
         <div class="category">
             <h2>🐲 Бос-Дуелі</h2>
-            <div class="command"><div class="command-name">/boss</div><div class="command-desc">🐲 Інформація про боса</div></div>
+            <div class="command"><div class="command-name">/boss</div><div class="command-desc">🐲 Бос для всіх чатів: /boss attack (раз на 2 год), /boss info. Шкода залежить від ваги, один удар максимум 40% здоров'я. Під час новорічного івенту дає сніжинки</div></div>
         </div>
 
         <!-- Івенти -->
         <div class="category">
             <h2>🎁 Івенти</h2>
             <div class="command"><div class="command-name">/events</div><div class="command-desc">🎉 Активні івенти й новорічна драбина нагород за сніжинки</div></div>
-            <div class="command"><div class="command-name">/eventsclaim</div><div class="command-desc">🎁 Забрати нагороди драбини: 10 ❄️ 100 монет, 25 ❄️ вітаміни, 50 ❄️ скін 🎅, 100 ❄️ скін ☃️</div></div>
+            <div class="command"><div class="command-name">/eventsclaim</div><div class="command-desc">🎁 Забрати нагороди драбини: 10 ❄️ 100 монет, 25 ❄️ вітаміни, 50 ❄️ скін 🎅, 100 ❄️ скін ☃️, 150 ❄️ енергетик ×5</div></div>
+            <div class="command"><div class="command-name">/advent</div><div class="command-desc">🎄 Адвент-календар (14.12–14.01): одне віконце на день, 24.12, 31.12 і 06.01 по 5 ❄️, за 20 віконець енергетик ×3</div></div>
             <div class="command"><div class="command-name">/eventjoin</div><div class="command-desc">🚪 Приєднатися до івенту</div></div>
             <div class="command"><div class="command-name">/eventprogress</div><div class="command-desc">📊 Прогрес в івенті</div></div>
         </div>
@@ -327,7 +328,7 @@
             <div class="command"><div class="command-name">/admin_addguildcoins &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">💰 Додати монети гільдії</div></div>
             <div class="command"><div class="command-name">/admin_removeguildcoins &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">💸 Видалити монети гільдії</div></div>
             <div class="command"><div class="command-name">/admin_addguildxp &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">⭐ Додати XP гільдії</div></div>
-            <div class="command"><div class="command-name">/setwipedb &lt;днів&gt;</div><div class="command-desc">🗓️ Автоматичне скидання бази раз на N днів (тільки власник бота). Також status, cancel, now</div><div class="example">/setwipedb 60</div></div>
+            <div class="command"><div class="command-name">/setwipedb</div><div class="command-desc">ℹ️ Більше не працює: автоматичного вайпу нема, дані гравців зберігаються</div></div>
         </div>
 
         <!-- Системні -->
@@ -339,7 +340,7 @@
             <div class="command"><div class="command-name">/adduser @username</div><div class="command-desc">➕ Додати юзернейм в базу</div></div>
             <div class="command"><div class="command-name">/removeuser @username</div><div class="command-desc">➖ Видалити юзернейм</div></div>
             <div class="command"><div class="command-name">/dbstatus</div><div class="command-desc">📊 Статус бази даних</div></div>
-            <div class="command"><div class="command-name">/resetdb</div><div class="command-desc">🔄 Перезавантажити базу (адмін)</div></div>
+            <div class="command"><div class="command-name">/resetdb</div><div class="command-desc">ℹ️ Більше не працює: команда ніколи нічого не видаляла</div></div>
             <div class="command"><div class="command-name">/cleanevents</div><div class="command-desc">🧹 Очистити дублікати івентів</div></div>
             <div class="command"><div class="command-name">/webapp</div><div class="command-desc">🌐 Веб-додаток бота</div></div>
         </div>
@@ -360,7 +361,7 @@
             </p>
             <p style="margin-top: 20px; font-size: 0.9em;">
                 Останнє оновлення: 2 квітня 2026<br>
-                Версія: 3.1 • 182 команд
+                Версія: 3.1 • 183 команд
             </p>
         </div>
     </div>
