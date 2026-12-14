@@ -28,7 +28,7 @@
 <body>
     <div class="container">
         <h1>🤖 Команди Бота</h1>
-        <p class="subtitle">Повний список всіх команд з поясненнями • 175 команд</p>
+        <p class="subtitle">Повний список всіх команд з поясненнями • 180 команд</p>
 
         <div class="important">
             <strong>⚠️ ВАЖЛИВО:</strong> Всі команди використовують підкреслення (_) між словами!<br>
@@ -46,6 +46,7 @@
             <div class="command"><div class="command-name">/userinfo &lt;ID&gt;</div><div class="command-desc">ℹ️ Інформація про користувача</div></div>
             <div class="command"><div class="command-name">/id</div><div class="command-desc">🔢 Показати ID користувача</div></div>
             <div class="command"><div class="command-name">/top</div><div class="command-desc">🏆 Топ гравців</div></div>
+            <div class="command"><div class="command-name">/language</div><div class="command-desc">🌐 Змінити мову бота: українська, English, русский (також /lang, /mova)</div></div>
         </div>
 
         <!-- Гра "Вирости Хряка" -->
@@ -71,6 +72,10 @@
             <div class="command"><div class="command-name">/buy &lt;предмет&gt;</div><div class="command-desc">🛒 Купити предмет</div></div>
             <div class="command"><div class="command-name">/inventory</div><div class="command-desc">🎒 Твій інвентар (предмети + скіни)</div></div>
             <div class="command"><div class="command-name">/use &lt;предмет&gt;</div><div class="command-desc">⚡ Використати предмет</div></div>
+            <div class="command"><div class="command-name">/crypto</div><div class="command-desc">🪙 Твій крипто-баланс і курс обміну</div></div>
+            <div class="command"><div class="command-name">/convert &lt;сума&gt;</div><div class="command-desc">💱 Обміняти ігрові монети на CRYPTO</div><div class="example">/convert 100</div></div>
+            <div class="command"><div class="command-name">/quests</div><div class="command-desc">📋 Щоденні квести</div></div>
+            <div class="command"><div class="command-name">/questclaim &lt;ID&gt;</div><div class="command-desc">🎁 Забрати нагороду за виконаний квест</div><div class="example">/questclaim feed_3_times</div></div>
         </div>
 
         <!-- Казино -->
@@ -94,6 +99,7 @@
             <div class="command"><div class="command-name">/trades</div><div class="command-desc">📋 Активні трейди</div></div>
             <div class="command"><div class="command-name">/accept &lt;ID&gt;</div><div class="command-desc">✅ Прийняти трейд</div></div>
             <div class="command"><div class="command-name">/cancel &lt;ID&gt;</div><div class="command-desc">❌ Скасувати трейд</div></div>
+            <div class="command"><div class="command-name">/trade_menu</div><div class="command-desc">💱 Меню трейдів монетами й предметами</div></div>
         </div>
 
         <!-- Квіз -->
@@ -132,6 +138,7 @@
             <div class="command"><div class="command-name">/childmarry &lt;ID1&gt; &lt;ID2&gt;</div><div class="command-desc">💒 Одружити дітей (створення онуків)</div></div>
             <div class="command"><div class="command-name">/pregnancies</div><div class="command-desc">🤰 Активні вагітності</div></div>
             <div class="command"><div class="command-name">/claimchildren</div><div class="command-desc">🎁 Отримати дітей (після вагітності)</div></div>
+            <div class="command"><div class="command-name">/genetics_menu</div><div class="command-desc">🧬 Меню генетики</div></div>
         </div>
 
         <!-- Турніри -->
@@ -156,6 +163,8 @@
             <div class="command"><div class="command-name">/demote &lt;user_id&gt;</div><div class="command-desc">⬇️ Знизити офіцера (власник)</div></div>
             <div class="command"><div class="command-name">/transferguild &lt;user_id&gt;</div><div class="command-desc">👑 Передати володіння гільдією</div></div>
             <div class="command"><div class="command-name">/deleteguild</div><div class="command-desc">❌ Видалити гільдію (власник)</div></div>
+            <div class="command"><div class="command-name">/guild_menu</div><div class="command-desc">🏰 Меню гільдії з усіма командами</div></div>
+            <div class="command"><div class="command-name">/guild_donatecoins &lt;кількість&gt;</div><div class="command-desc">💰 Внести монети до скриньки гільдії</div><div class="example">/guild_donatecoins 50</div></div>
         </div>
 
         <!-- Території -->
@@ -191,6 +200,7 @@
             <h2>⚔️ Гільдії - Воїни</h2>
             <div class="command"><div class="command-name">/guild_warriors</div><div class="command-desc">⚔️ Армія гільдії</div></div>
             <div class="command"><div class="command-name">/guild_buy_warrior &lt;тип&gt; &lt;кількість&gt;</div><div class="command-desc">🛒 Купити воїнів</div><div class="example">Типи: regular (100 монет), matochnik (500), elite (1000), legendary (5000)</div></div>
+            <div class="command"><div class="command-name">/warriors_menu</div><div class="command-desc">🪖 Меню армії гільдії</div></div>
         </div>
 
         <!-- Предмети -->
@@ -202,6 +212,8 @@
             <div class="command"><div class="command-name">/guild_withdraw &lt;ID&gt; &lt;кількість&gt;</div><div class="command-desc">💸 Вивести предмет з гільдії</div></div>
             <div class="command"><div class="command-name">/guild_claim_item &lt;ID&gt; &lt;кількість&gt;</div><div class="command-desc">📦 Вивести предмет в інвентар</div></div>
             <div class="command"><div class="command-name">/guild_withdraw_coins &lt;сума&gt;</div><div class="command-desc">💰 Вивести монети з гільдії</div></div>
+            <div class="command"><div class="command-name">/items_menu</div><div class="command-desc">🎒 Меню предметів</div></div>
+            <div class="command"><div class="command-name">/use_item &lt;ID&gt;</div><div class="command-desc">⚡ Використати предмет гільдії для бафу</div></div>
         </div>
 
         <!-- Трейд Предметів -->
@@ -263,6 +275,16 @@
             <div class="command"><div class="command-name">/kickme</div><div class="command-desc">🚪 Вийти з чату</div></div>
         </div>
 
+        <!-- Свині -->
+        <div class="category">
+            <h2>🐽 Свинячі Гіфки</h2>
+            <div class="command"><div class="command-name">/pig</div><div class="command-desc">🐷 Випадкова гіфка зі свинею (також /svynia, /hryu). Можна до 5 за раз</div><div class="example">/pig 3</div></div>
+            <div class="command"><div class="command-name">/piglet</div><div class="command-desc">🐖 Милі поросята (також /porosia)</div></div>
+            <div class="command"><div class="command-name">/svinki</div><div class="command-desc">📺 Гіфка з каналів свинок у Telegram</div></div>
+            <div class="command"><div class="command-name">/pigtime &lt;ГГ:ХХ&gt;</div><div class="command-desc">⏰ Щоденна свиня в чат у вибраний час (за Києвом). У групах налаштовують адміни. /pigtime без часу показує налаштування, /pigtime off вимикає (також /pigdaily)</div><div class="example">/pigtime 09:00</div></div>
+        </div>
+
+
         <!-- Адмін Чат -->
         <div class="category">
             <h2>🛡️ Адмін-Команди (Чат)</h2>
@@ -303,6 +325,7 @@
             <div class="command"><div class="command-name">/admin_addguildcoins &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">💰 Додати монети гільдії</div></div>
             <div class="command"><div class="command-name">/admin_removeguildcoins &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">💸 Видалити монети гільдії</div></div>
             <div class="command"><div class="command-name">/admin_addguildxp &lt;гільдія&gt; &lt;сума&gt;</div><div class="command-desc">⭐ Додати XP гільдії</div></div>
+            <div class="command"><div class="command-name">/setwipedb &lt;днів&gt;</div><div class="command-desc">🗓️ Автоматичне скидання бази раз на N днів (тільки власник бота). Також status, cancel, now</div><div class="example">/setwipedb 60</div></div>
         </div>
 
         <!-- Системні -->
@@ -335,7 +358,7 @@
             </p>
             <p style="margin-top: 20px; font-size: 0.9em;">
                 Останнє оновлення: 2 квітня 2026<br>
-                Версія: 3.1 • 175 команд
+                Версія: 3.1 • 180 команд
             </p>
         </div>
     </div>
