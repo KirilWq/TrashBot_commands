@@ -28,7 +28,7 @@
 <body>
     <div class="container">
         <h1>🤖 Команди Бота</h1>
-        <p class="subtitle">Повний список всіх команд з поясненнями • 183 команд</p>
+        <p class="subtitle">Повний список всіх команд з поясненнями • 185 команд</p>
 
         <div class="important">
             <strong>⚠️ ВАЖЛИВО:</strong> Всі команди використовують підкреслення (_) між словами!<br>
@@ -48,6 +48,7 @@
             <div class="command"><div class="command-name">/id</div><div class="command-desc">🔢 Показати ID користувача</div></div>
             <div class="command"><div class="command-name">/top</div><div class="command-desc">🏆 Топ гравців</div></div>
             <div class="command"><div class="command-name">/language</div><div class="command-desc">🌐 Змінити мову бота: українська, English, русский (також /lang, /mova)</div></div>
+            <div class="command"><div class="command-name">/settings</div><div class="command-desc">⚙️ Налаштування групи (лише адмін): вимкнути повідомлення бота в чат (бос, свята) і образливі розваги</div></div>
         </div>
 
         <!-- Гра "Вирости Хряка" -->
@@ -61,7 +62,7 @@
             <div class="command"><div class="command-name">/globaltop</div><div class="command-desc">🌍 Глобальний топ хряків всіх чатів</div></div>
             <div class="command"><div class="command-name">/achievements</div><div class="command-desc">🏆 Твої досягнення</div></div>
             <div class="command"><div class="command-name">/upgrade</div><div class="command-desc">⬆️ Прокачка хряка за монети: 🍽️ Годівниця (годування до раз на 6 год), 🧱 Шлунок, 🎯 Апетит, 💪 М'язи (сила в дуелях), 💰 Скарбничка (монети за годування), 🐽 Нюх (шанс пригоди). Також /upgrade назва, наприклад /upgrade нюх</div></div>
-            <div class="command"><div class="command-name">/duel</div><div class="command-desc">⚔️ Виклик на дуель (inline кнопки)</div></div>
+            <div class="command"><div class="command-name">/duel</div><div class="command-desc">⚔️ Виклик на дуель (inline кнопки). Відповіддю на повідомлення або /duel @нік: виклик конкретній людині. Після дуелі є кнопка «🔁 Реванш»</div></div>
             <div class="command"><div class="command-name">/duelteambattle</div><div class="command-desc">👥 Командна дуель (2v2, 3v3)</div></div>
         </div>
 
@@ -69,7 +70,7 @@
         <div class="category">
             <h2>💰 Економіка та Магазин</h2>
             <div class="command"><div class="command-name">/balance</div><div class="command-desc">💰 Баланс монет, XP та Crypto</div></div>
-            <div class="command"><div class="command-name">/daily</div><div class="command-desc">🎁 Щоденний бонус (10+ монет, 5+ XP, у грудні ще +1 ❄️ сніжинка)</div></div>
+            <div class="command"><div class="command-name">/daily</div><div class="command-desc">🎁 Щоденний бонус (10+ монет, 5+ XP, у грудні ще +1 ❄️ сніжинка). Віхи стріку 3/7/14/30 днів дають монети й предмети; один пропущений день на тиждень стрік не ламає</div></div>
             <div class="command"><div class="command-name">/shop</div><div class="command-desc">🏪 Магазин предметів</div></div>
             <div class="command"><div class="command-name">/buy &lt;предмет&gt;</div><div class="command-desc">🛒 Купити предмет</div></div>
             <div class="command"><div class="command-name">/inventory</div><div class="command-desc">🎒 Твій інвентар (предмети + скіни)</div></div>
@@ -107,14 +108,14 @@
         <!-- Квіз -->
         <div class="category">
             <h2>🧠 Квіз (Вікторина)</h2>
-            <div class="command"><div class="command-name">/quiz</div><div class="command-desc">🧠 Почати вікторину (10 питань)</div></div>
+            <div class="command"><div class="command-name">/quiz</div><div class="command-desc">🧠 Почати вікторину (10 питань на день): спершу нові питання, потім ті, де помилився, потім «друге коло» за пів нагороди</div></div>
             <div class="command"><div class="command-name">/quizstats</div><div class="command-desc">📊 Статистика квізу (правильні/неправильні)</div></div>
         </div>
 
         <!-- Статистика -->
         <div class="category">
             <h2>📊 Статистика</h2>
-            <div class="command"><div class="command-name">/mystats</div><div class="command-desc">📈 Твоя особиста статистика</div></div>
+            <div class="command"><div class="command-name">/mystats</div><div class="command-desc">📈 Твоя особиста статистика. За кожен новий рівень: 25 × рівень монет, на кожному 5-му і 10-му рівні ще предмети</div></div>
             <div class="command"><div class="command-name">/stats</div><div class="command-desc">📊 Статистика чату</div></div>
             <div class="command"><div class="command-name">/leaderboard</div><div class="command-desc">🏆 Лідерборд гравців за тиждень</div></div>
             <div class="command"><div class="command-name">/activity</div><div class="command-desc">📅 Твоя активність (повідомлення)</div></div>
@@ -247,7 +248,7 @@
         <!-- Бос-Дуелі -->
         <div class="category">
             <h2>🐲 Бос-Дуелі</h2>
-            <div class="command"><div class="command-name">/boss</div><div class="command-desc">🐲 Бос для всіх чатів: /boss attack (раз на 2 год), /boss info. Шкода залежить від ваги, один удар максимум 40% здоров'я. Під час новорічного івенту дає сніжинки</div></div>
+            <div class="command"><div class="command-name">/boss</div><div class="command-desc">🐲 Бос для всіх чатів: /boss attack (раз на 2 год), /boss info. Шкода залежить від ваги, один удар максимум 40% здоров'я. Під час новорічного івенту дає сніжинки. Здоров'я нового боса залежить від кількості гравців, нагорода росте з рівнем (до 1500 монет). Кнопка «⚔️ Атакувати», а коли бос ледь живий або загинув, бот пише в кожен чат, звідки його били</div></div>
         </div>
 
         <!-- Івенти -->
@@ -256,8 +257,9 @@
             <div class="command"><div class="command-name">/events</div><div class="command-desc">🎉 Активні івенти й новорічна драбина нагород за сніжинки</div></div>
             <div class="command"><div class="command-name">/eventsclaim</div><div class="command-desc">🎁 Забрати нагороди драбини: 10 ❄️ 100 монет, 25 ❄️ вітаміни, 50 ❄️ скін 🎅, 100 ❄️ скін ☃️, 150 ❄️ енергетик ×5</div></div>
             <div class="command"><div class="command-name">/advent</div><div class="command-desc">🎄 Адвент-календар (14.12–14.01): одне віконце на день, 24.12, 31.12 і 06.01 по 5 ❄️, за 20 віконець енергетик ×3</div></div>
+            <div class="command"><div class="command-name">/snowball</div><div class="command-desc">❄️ Кинути сніжку (14.12–14.01): відповіддю на повідомлення, /snowball @нік або у випадкового гравця. 3 кидки на день, за перші 2 влучання по +1 ❄️</div></div>
             <div class="command"><div class="command-name">/eventjoin</div><div class="command-desc">🚪 Приєднатися до івенту</div></div>
-            <div class="command"><div class="command-name">/eventprogress</div><div class="command-desc">📊 Прогрес в івенті</div></div>
+            <div class="command"><div class="command-name">/eventprogress</div><div class="command-desc">📊 Прогрес в івенті. Після 150 ❄️ кожні 25 ❄️ дають 🎁 коробку з монетами або предметами</div></div>
         </div>
 
         <!-- Розваги -->
